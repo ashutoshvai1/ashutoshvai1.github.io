@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ashutosh Vaishnav | Efficient ML Researcher</title>
+    <meta
+      name="description"
+      content="Ashutosh Vaishnav is an ML researcher focused on efficient models, inference, and practical AI systems."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Ashutosh Vaishnav home">AV</a>
+      <nav>
+        <a href="#work">Work</a>
+        <a href="#research">Research</a>
+        <a href="#systems">Systems</a>
+        <a href="#foundation">Foundation</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow">Efficient ML / inference / ML systems</p>
+          <h1>Ashutosh Vaishnav</h1>
+          <p class="lead">
+            ML researcher focused on efficient models, inference, and practical AI
+            systems. I work on making models smaller, faster, and easier to move
+            from research ideas into real deployments.
+          </p>
+          <div class="hero-actions" aria-label="Primary links">
+            <a class="button primary" href="assets/cv.pdf">Download CV</a>
+            <a class="button" href="mailto:mrashutoshv@gmail.com">Email</a>
+            <a class="button" href="https://github.com/ashutoshvai1">GitHub</a>
+            <a class="button" href="https://www.linkedin.com/in/ashutosh-vaishnav-2881b984/">LinkedIn</a>
+          </div>
+          <dl class="proof-points" aria-label="Profile highlights">
+            <div>
+              <dt>Current role</dt>
+              <dd>PhD researcher in Computer Science at Aalto University</dd>
+            </div>
+            <div>
+              <dt>Research focus</dt>
+              <dd>Efficient ML, model compression, edge inference, forecasting</dd>
+            </div>
+            <div>
+              <dt>Systems range</dt>
+              <dd>Cloud ML, Kubernetes, GCP, Vertex AI, Azure ML, HPC</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="system-panel" aria-label="Efficient ML research system diagram">
+          <div class="panel-header">
+            <span>Research Loop</span>
+            <span>efficiency first</span>
+          </div>
+          <svg class="system-map" viewBox="0 0 640 430" role="img" aria-labelledby="system-map-title">
+            <title id="system-map-title">A diagram showing research ideas moving through model design, constraints, inference, and deployment feedback.</title>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+                <path d="M0,0 L0,6 L8,3 z"></path>
+              </marker>
+            </defs>
+            <path class="flow" d="M154 118 C232 52 406 52 486 118"></path>
+            <path class="flow" d="M522 168 C568 244 536 334 456 364"></path>
+            <path class="flow" d="M374 372 C264 408 138 350 126 238"></path>
+            <path class="flow" d="M126 190 C118 158 126 136 154 118"></path>
+
+            <g class="node node-a">
+              <rect x="70" y="88" width="168" height="92" rx="8"></rect>
+              <text x="94" y="124">Research</text>
+              <text x="94" y="150">question</text>
+            </g>
+            <g class="node node-b">
+              <rect x="398" y="88" width="172" height="92" rx="8"></rect>
+              <text x="426" y="124">Model</text>
+              <text x="426" y="150">structure</text>
+            </g>
+            <g class="node node-c">
+              <rect x="388" y="290" width="180" height="92" rx="8"></rect>
+              <text x="418" y="326">Inference</text>
+              <text x="418" y="352">constraints</text>
+            </g>
+            <g class="node node-d">
+              <rect x="70" y="290" width="184" height="92" rx="8"></rect>
+              <text x="98" y="326">Deployment</text>
+              <text x="98" y="352">feedback</text>
+            </g>
+
+            <g class="metric" transform="translate(238 196)">
+              <circle cx="82" cy="40" r="58"></circle>
+              <text x="82" y="31" text-anchor="middle">smaller</text>
+              <text x="82" y="55" text-anchor="middle">faster</text>
+            </g>
+          </svg>
+          <div class="panel-metrics">
+            <div><strong>37 ms</strong><span>mobile AR inference latency, enabling 30 fps</span></div>
+            <div><strong>10x</strong><span>DNN compression experiments</span></div>
+            <div><strong>250+</strong><span>students taught cloud systems</span></div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section-shell" id="work">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2>Research and systems projects with an efficiency bias.</h2>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card featured">
+            <p class="work-type">Time-series forecasting</p>
+            <h3>Low-rank models for efficient and accurate forecasting</h3>
+            <p>
+              Analyzes intrinsic low-rank structure in common time-series
+              benchmarks and uses it to challenge heavier forecasting pipelines.
+            </p>
+            <ul>
+              <li>Designed a simpler filterbank architecture for strong evaluated benchmark performance.</li>
+              <li>Focused on reducing model complexity without giving up accuracy.</li>
+            </ul>
+          </article>
+
+          <article class="work-card">
+            <p class="work-type">Model compression</p>
+            <h3>Meta Compression for deep neural networks</h3>
+            <p>
+              A meta-learning approach for recommending compression methods under
+              size and accuracy constraints.
+            </p>
+            <ul>
+              <li>Targets practical trade-offs in pruning, compression, and accuracy.</li>
+              <li>Uses generative modeling to guide compression choices across constraints.</li>
+            </ul>
+          </article>
+
+          <article class="work-card">
+            <p class="work-type">Edge computer vision</p>
+            <h3>InDepth: real-time depth inpainting for mobile AR</h3>
+            <p>
+              CNN-based depth enhancement for ToF sensor maps, built for accurate
+              3D perception on resource-constrained devices.
+            </p>
+            <ul>
+              <li>Published in IMWUT 2022.</li>
+              <li>Reached 37 ms end-to-end latency on NVIDIA Jetson AGX Xavier.</li>
+            </ul>
+          </article>
+
+          <article class="work-card">
+            <p class="work-type">Efficient AIoT inference</p>
+            <h3>Mixture of class-aware experts</h3>
+            <p>
+              Explores class-aware pruning to construct efficient mixture-of-experts
+              inference paths for AIoT devices.
+            </p>
+            <ul>
+              <li>Explores confidence-based routing for selective computation.</li>
+              <li>Targets efficiency gains and accuracy improvements together.</li>
+            </ul>
+          </article>
+
+          <article class="work-card">
+            <p class="work-type">Robust inference</p>
+            <h3>Adversarial detection for automated self-checkout</h3>
+            <p>
+              Benchmarked deep-learning detection methods and analyzed latency
+              bottlenecks for an industry client building automated retail systems.
+            </p>
+            <ul>
+              <li>Integrated multiple detection approaches into a working proof of concept.</li>
+              <li>Delivered architecture trade-offs and deployment recommendations.</li>
+            </ul>
+          </article>
+
+          <article class="work-card">
+            <p class="work-type">Cloud ML systems</p>
+            <h3>Automated grading infrastructure on GCP</h3>
+            <p>
+              Built and maintained cloud infrastructure for a systems course at
+              Aalto University across three academic years.
+            </p>
+            <ul>
+              <li>Used Docker, Kubernetes, Cloud Functions, RabbitMQ, gRPC, and CI/CD.</li>
+              <li>Supported hands-on infrastructure learning for 250+ students.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-band" id="research">
+        <div class="section-shell two-column">
+          <div class="section-heading sticky-heading">
+            <p class="eyebrow">Research themes</p>
+            <h2>Where I spend most of my attention.</h2>
+            <p>
+              My work sits between model design and deployment constraints:
+              accuracy matters, but so do latency, memory, compute budget, and
+              system complexity.
+            </p>
+          </div>
+
+          <div class="theme-list">
+            <article>
+              <h3>Efficient ML and model compression</h3>
+              <p>Pruning, quantization, architecture choice, and compression decisions under explicit size and accuracy constraints.</p>
+            </article>
+            <article>
+              <h3>Edge and on-device inference</h3>
+              <p>Real-time perception systems and AIoT inference paths designed for constrained hardware.</p>
+            </article>
+            <article>
+              <h3>Forecasting with simpler models</h3>
+              <p>Time-series modeling that asks when structure can replace unnecessary parameter count.</p>
+            </article>
+            <article>
+              <h3>Production-aware AI systems</h3>
+              <p>Cloud ML infrastructure, deployment trade-offs, and the operational path from prototype to working system.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell publication-section">
+        <div class="section-heading">
+          <p class="eyebrow">Publications</p>
+          <h2>Selected papers and manuscripts.</h2>
+        </div>
+
+        <div class="publication-list">
+          <article>
+            <div>
+              <h3>Low-rank Models for Efficient and Accurate Time Series Forecasting</h3>
+              <p>Manuscript on low-rank structure and efficient forecasting architectures evaluated against stronger baselines.</p>
+            </div>
+            <span>In review</span>
+          </article>
+          <article>
+            <div>
+              <h3>Learning to Predict Head Pose in Remotely-Rendered Virtual Reality</h3>
+              <p>Evaluation of 6DoF head-pose prediction choices for remotely rendered VR.</p>
+            </div>
+            <a href="https://doi.org/10.1145/3587819.3590972">MMSys 2023</a>
+          </article>
+          <article>
+            <div>
+              <h3>InDepth: Real-time Depth Inpainting for Mobile Augmented Reality</h3>
+              <p>Real-time depth estimation and scene understanding for mobile augmented reality.</p>
+            </div>
+            <a href="https://doi.org/10.1145/3517260">IMWUT 2022</a>
+          </article>
+          <article>
+            <div>
+              <h3>Meta Compression: Learning to Compress Deep Neural Networks</h3>
+              <p>Meta-learning framework for compression recommendations under deployment constraints, reported as current work.</p>
+            </div>
+            <span>In preparation</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell" id="systems">
+        <div class="section-heading">
+          <p class="eyebrow">Systems experience</p>
+          <h2>Useful beyond the model checkpoint.</h2>
+        </div>
+
+        <div class="systems-grid">
+          <article>
+            <h3>ML platforms</h3>
+            <p>Azure ML, Vertex AI, Weights &amp; Biases, MLflow, Kubeflow</p>
+          </article>
+          <article>
+            <h3>Infrastructure</h3>
+            <p>GCP, Docker, Kubernetes, Terraform, CI/CD, gRPC, RabbitMQ</p>
+          </article>
+          <article>
+            <h3>Compute</h3>
+            <p>Slurm, HPC workflows, LUMI supercomputer experience</p>
+          </article>
+          <article>
+            <h3>Programming</h3>
+            <p>Python, with working knowledge of C++, C, and Go</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-band foundation-band" id="foundation">
+        <div class="section-shell two-column">
+          <div class="section-heading sticky-heading">
+            <p class="eyebrow">Foundation</p>
+            <h2>A technical path built on depth, range, and high standards.</h2>
+            <p>
+              I combine a computer science PhD focus on efficient ML systems
+              with earlier training in information networks and electrical
+              engineering. That background gives me a practical foundation in
+              optimization, signal structure, edge constraints, and infrastructure.
+            </p>
+          </div>
+
+          <div class="timeline">
+            <article>
+              <span>Ongoing</span>
+              <h3>Aalto University</h3>
+              <p>PhD in Computer Science, supervised by Prof. Mario Di Francesco.</p>
+            </article>
+            <article>
+              <span>2017 - 2019</span>
+              <h3>KTH Royal Institute of Technology</h3>
+              <p>M.Sc. in Information and Network Engineering, GPA 4.87/5. KTH Master's Challenge winner and International Student Ambassador.</p>
+            </article>
+            <article>
+              <span>2013 - 2017</span>
+              <h3>IIT Jodhpur</h3>
+              <p>B.Tech. in Electrical Engineering, GPA 9.01/10. Full scholarship, top 0.3% in IIT JEE, and Head of Electronics Club.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell contact-section" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Interested in efficient ML research, inference, or ML systems roles.</h2>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:mrashutoshv@gmail.com">mrashutoshv@gmail.com</a>
+          <a class="button" href="assets/cv.pdf">CV PDF</a>
+          <a class="button" href="https://github.com/ashutoshvai1">GitHub</a>
+          <a class="button" href="https://www.linkedin.com/in/ashutosh-vaishnav-2881b984/">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Ashutosh Vaishnav - Espoo, Finland</p>
+    </footer>
+  </body>
+</html>
