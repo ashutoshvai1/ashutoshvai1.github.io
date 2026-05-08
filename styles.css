@@ -229,17 +229,19 @@ h3 {
   width: 100%;
   height: auto;
   background:
-    linear-gradient(90deg, rgba(36, 87, 255, 0.025) 1px, transparent 1px),
-    linear-gradient(0deg, rgba(36, 87, 255, 0.025) 1px, transparent 1px);
-  background-size: 32px 32px;
+    radial-gradient(circle at 15% 20%, rgba(36, 87, 255, 0.08), transparent 55%),
+    radial-gradient(circle at 85% 80%, rgba(0, 124, 137, 0.08), transparent 55%),
+    linear-gradient(90deg, rgba(36, 87, 255, 0.018) 1px, transparent 1px),
+    linear-gradient(0deg, rgba(36, 87, 255, 0.018) 1px, transparent 1px);
+  background-size: auto, auto, 36px 36px, 36px 36px;
 }
 
 .connector {
   fill: none;
   stroke: var(--blue);
-  stroke-width: 2.5;
+  stroke-width: 2.2;
   stroke-linecap: round;
-  opacity: 0.82;
+  opacity: 0.78;
 }
 
 .design-flow {
@@ -271,58 +273,62 @@ h3 {
 
 .node rect {
   fill: #ffffff;
-  stroke: var(--line);
-  stroke-width: 2;
+  stroke: rgba(13, 39, 50, 0.16);
+  stroke-width: 1.6;
 }
 
 .node text {
   fill: var(--deep);
-  font-size: 16px;
-  font-weight: 800;
+  font-size: 15px;
+  font-weight: 750;
 }
 
 .node-a rect {
-  stroke: rgba(0, 124, 137, 0.7);
+  fill: rgba(0, 124, 137, 0.05);
+  stroke: rgba(0, 124, 137, 0.55);
 }
 
 .node-b rect {
-  stroke: rgba(36, 87, 255, 0.35);
+  fill: rgba(36, 87, 255, 0.05);
+  stroke: rgba(36, 87, 255, 0.45);
 }
 
 .node-c rect {
-  stroke: rgba(176, 93, 0, 0.65);
+  fill: rgba(176, 93, 0, 0.05);
+  stroke: rgba(176, 93, 0, 0.55);
 }
 
 .node-d rect {
-  stroke: rgba(176, 93, 0, 0.65);
+  fill: rgba(176, 93, 0, 0.05);
+  stroke: rgba(176, 93, 0, 0.55);
 }
 
 .constraint-box rect {
-  fill: rgba(255, 255, 255, 0.97);
-  stroke: rgba(0, 124, 137, 0.42);
-  stroke-width: 2;
+  fill: rgba(255, 255, 255, 0.98);
+  stroke: rgba(0, 124, 137, 0.32);
+  stroke-width: 1.8;
 }
 
 .constraint-box text {
   fill: var(--deep);
-  font-size: 14px;
-  font-weight: 800;
+  font-size: 13.5px;
+  font-weight: 750;
 }
 
 .constraint-box .constraint-title {
-  font-size: 15px;
-  font-weight: 850;
+  font-size: 14.5px;
+  font-weight: 800;
 }
 
 .constraint-pill rect {
-  fill: rgba(0, 124, 137, 0.09);
-  stroke: rgba(0, 124, 137, 0.3);
-  stroke-width: 1.4;
+  fill: rgba(0, 124, 137, 0.12);
+  stroke: rgba(0, 124, 137, 0.35);
+  stroke-width: 1.2;
 }
 
 .constraint-pill text {
-  font-size: 13px;
-  font-weight: 760;
+  font-size: 12.5px;
+  font-weight: 750;
 }
 
 .outcome rect {
