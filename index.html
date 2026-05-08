@@ -6,7 +6,7 @@
     <title>Ashutosh Vaishnav | Efficient ML Researcher</title>
     <meta
       name="description"
-      content="Ashutosh Vaishnav is an ML researcher focused on efficient models, inference, and practical AI systems."
+      content="Ashutosh Vaishnav is an ML researcher focused on efficient machine learning, model compression, and deployable AI systems."
     >
     <link rel="stylesheet" href="styles.css">
   </head>
@@ -25,12 +25,13 @@
     <main id="top">
       <section class="hero section-shell">
         <div class="hero-copy">
-          <p class="eyebrow">Efficient ML / inference / ML systems</p>
+          <p class="eyebrow">Efficient ML / deployable AI systems</p>
           <h1>Ashutosh Vaishnav</h1>
           <p class="lead">
-            ML researcher focused on efficient models, inference, and practical AI
-            systems. I work on making models smaller, faster, and easier to move
-            from research ideas into real deployments.
+            ML researcher focused on efficient machine learning and deployable
+            AI systems. I design lean architectures from scratch when structure
+            can replace size, and compress pretrained models for real latency,
+            memory, and compute constraints.
           </p>
           <div class="hero-actions" aria-label="Primary links">
             <a class="button primary" href="assets/cv.pdf">Download CV</a>
@@ -45,7 +46,7 @@
             </div>
             <div>
               <dt>Research focus</dt>
-              <dd>Efficient ML, model compression, edge inference, forecasting</dd>
+              <dd>Efficient architectures, model compression, edge ML, forecasting</dd>
             </div>
             <div>
               <dt>Systems range</dt>
@@ -56,52 +57,61 @@
 
         <aside class="system-panel" aria-label="Efficient ML research system diagram">
           <div class="panel-header">
-            <span>Research Loop</span>
-            <span>efficiency first</span>
+            <span>Two Paths To Deployable AI</span>
+            <span>architecture + compression</span>
           </div>
           <svg class="system-map" viewBox="0 0 640 430" role="img" aria-labelledby="system-map-title">
-            <title id="system-map-title">A diagram showing research ideas moving through model design, constraints, inference, and deployment feedback.</title>
+            <title id="system-map-title">A diagram showing efficient ML work through architecture design from scratch and compression of pretrained models.</title>
             <defs>
               <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
                 <path d="M0,0 L0,6 L8,3 z"></path>
               </marker>
             </defs>
-            <path class="flow" d="M154 118 C232 52 406 52 486 118"></path>
-            <path class="flow" d="M522 168 C568 244 536 334 456 364"></path>
-            <path class="flow" d="M374 372 C264 408 138 350 126 238"></path>
-            <path class="flow" d="M126 190 C118 158 126 136 154 118"></path>
+            <path class="flow" d="M126 120 H262"></path>
+            <path class="flow" d="M378 120 H514"></path>
+            <path class="flow amber-flow" d="M126 304 H262"></path>
+            <path class="flow amber-flow" d="M378 304 H514"></path>
+            <path class="merge-flow" d="M514 120 C574 160 574 264 514 304"></path>
+            <path class="feedback-flow" d="M320 360 C246 404 142 382 110 326"></path>
 
+            <g class="lane-label">
+              <text x="78" y="56">Path 1</text>
+              <text x="78" y="240">Path 2</text>
+            </g>
             <g class="node node-a">
-              <rect x="70" y="88" width="168" height="92" rx="8"></rect>
-              <text x="94" y="124">Research</text>
-              <text x="94" y="150">question</text>
+              <rect x="64" y="82" width="164" height="78" rx="8"></rect>
+              <text x="88" y="113">Structure</text>
+              <text x="88" y="139">in the data</text>
             </g>
             <g class="node node-b">
-              <rect x="398" y="88" width="172" height="92" rx="8"></rect>
-              <text x="426" y="124">Model</text>
-              <text x="426" y="150">structure</text>
+              <rect x="268" y="82" width="156" height="78" rx="8"></rect>
+              <text x="292" y="113">Design lean</text>
+              <text x="292" y="139">architecture</text>
             </g>
             <g class="node node-c">
-              <rect x="388" y="290" width="180" height="92" rx="8"></rect>
-              <text x="418" y="326">Inference</text>
-              <text x="418" y="352">constraints</text>
+              <rect x="64" y="266" width="164" height="78" rx="8"></rect>
+              <text x="88" y="297">Pretrained</text>
+              <text x="88" y="323">model</text>
             </g>
             <g class="node node-d">
-              <rect x="70" y="290" width="184" height="92" rx="8"></rect>
-              <text x="98" y="326">Deployment</text>
-              <text x="98" y="352">feedback</text>
+              <rect x="268" y="266" width="156" height="78" rx="8"></rect>
+              <text x="292" y="297">Compress to</text>
+              <text x="292" y="323">constraints</text>
             </g>
-
-            <g class="metric" transform="translate(238 196)">
-              <circle cx="82" cy="40" r="58"></circle>
-              <text x="82" y="31" text-anchor="middle">smaller</text>
-              <text x="82" y="55" text-anchor="middle">faster</text>
+            <g class="outcome">
+              <rect x="452" y="174" width="132" height="84" rx="8"></rect>
+              <text x="518" y="207" text-anchor="middle">Deployable</text>
+              <text x="518" y="233" text-anchor="middle">AI system</text>
+            </g>
+            <g class="constraint-chip">
+              <rect x="228" y="186" width="184" height="54" rx="27"></rect>
+              <text x="320" y="220" text-anchor="middle">latency / memory / compute</text>
             </g>
           </svg>
           <div class="panel-metrics">
-            <div><strong>37 ms</strong><span>mobile AR inference latency, enabling 30 fps</span></div>
-            <div><strong>10x</strong><span>DNN compression experiments</span></div>
-            <div><strong>250+</strong><span>students taught cloud systems</span></div>
+            <div><strong>Scratch</strong><span>efficient architectures when structure can replace size</span></div>
+            <div><strong>Compress</strong><span>pretrained models toward real deployment constraints</span></div>
+            <div><strong>Deploy</strong><span>systems thinking around latency, memory, compute, and reliability</span></div>
           </div>
         </aside>
       </section>
@@ -109,7 +119,27 @@
       <section class="section-shell" id="work">
         <div class="section-heading">
           <p class="eyebrow">Selected work</p>
-          <h2>Research and systems projects with an efficiency bias.</h2>
+          <h2>Two ways I approach efficient ML.</h2>
+        </div>
+
+        <div class="approach-grid">
+          <article>
+            <span>01</span>
+            <h3>Design efficient architectures from scratch</h3>
+            <p>
+              When the problem has exploitable structure, I prefer compact model
+              designs over adding unnecessary parameter count.
+            </p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Compress pretrained models as far as constraints allow</h3>
+            <p>
+              When a strong model already exists, I focus on pruning,
+              quantization, routing, and recommendation strategies that preserve
+              accuracy under deployment constraints.
+            </p>
+          </article>
         </div>
 
         <div class="work-grid">
@@ -148,7 +178,7 @@
             </p>
             <ul>
               <li>Published in IMWUT 2022.</li>
-              <li>Reached 37 ms end-to-end latency on NVIDIA Jetson AGX Xavier.</li>
+              <li>Optimized for real-time execution on NVIDIA Jetson AGX Xavier.</li>
             </ul>
           </article>
 
@@ -187,7 +217,7 @@
             </p>
             <ul>
               <li>Used Docker, Kubernetes, Cloud Functions, RabbitMQ, gRPC, and CI/CD.</li>
-              <li>Supported hands-on infrastructure learning for 250+ students.</li>
+              <li>TA for three years in Aalto's large, highly rated Cloud Software and Systems course.</li>
             </ul>
           </article>
         </div>
@@ -267,7 +297,7 @@
       <section class="section-shell" id="systems">
         <div class="section-heading">
           <p class="eyebrow">Systems experience</p>
-          <h2>Useful beyond the model checkpoint.</h2>
+          <h2>From research to systems.</h2>
         </div>
 
         <div class="systems-grid">
@@ -294,7 +324,7 @@
         <div class="section-shell two-column">
           <div class="section-heading sticky-heading">
             <p class="eyebrow">Foundation</p>
-            <h2>A technical path built on depth, range, and high standards.</h2>
+            <h2>Technical foundations.</h2>
             <p>
               I combine a computer science PhD focus on efficient ML systems
               with earlier training in information networks and electrical
@@ -326,7 +356,7 @@
       <section class="section-shell contact-section" id="contact">
         <div>
           <p class="eyebrow">Contact</p>
-          <h2>Interested in efficient ML research, inference, or ML systems roles.</h2>
+          <h2>Reach out if you want to talk about efficient ML, model compression, architecture design, or ML systems.</h2>
         </div>
         <div class="contact-actions">
           <a class="button primary" href="mailto:mrashutoshv@gmail.com">mrashutoshv@gmail.com</a>

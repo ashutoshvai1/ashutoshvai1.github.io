@@ -232,13 +232,29 @@ h3 {
   background-size: 34px 34px;
 }
 
-.flow {
+.flow,
+.merge-flow,
+.feedback-flow {
   fill: none;
   stroke: var(--blue);
   stroke-width: 3;
   stroke-linecap: round;
   opacity: 0.72;
   marker-end: url("#arrow");
+}
+
+.amber-flow {
+  stroke: var(--amber);
+}
+
+.merge-flow {
+  stroke: var(--teal);
+}
+
+.feedback-flow {
+  stroke: var(--muted);
+  stroke-dasharray: 7 8;
+  opacity: 0.55;
 }
 
 .system-map marker path {
@@ -253,7 +269,7 @@ h3 {
 
 .node text {
   fill: var(--deep);
-  font-size: 21px;
+  font-size: 18px;
   font-weight: 800;
 }
 
@@ -265,15 +281,34 @@ h3 {
   stroke: rgba(176, 93, 0, 0.65);
 }
 
-.metric circle {
-  fill: var(--deep);
-  stroke: rgba(0, 124, 137, 0.5);
-  stroke-width: 5;
+.lane-label text {
+  fill: var(--muted);
+  font-size: 14px;
+  font-weight: 850;
+  text-transform: uppercase;
 }
 
-.metric text {
+.outcome rect {
+  fill: var(--deep);
+  stroke: rgba(0, 124, 137, 0.7);
+  stroke-width: 2;
+}
+
+.outcome text {
   fill: #ffffff;
-  font-size: 22px;
+  font-size: 18px;
+  font-weight: 850;
+}
+
+.constraint-chip rect {
+  fill: #ffffff;
+  stroke: rgba(0, 124, 137, 0.28);
+  stroke-width: 2;
+}
+
+.constraint-chip text {
+  fill: var(--deep);
+  font-size: 15px;
   font-weight: 850;
 }
 
@@ -319,6 +354,41 @@ h3 {
   margin: 18px 0 0;
   color: var(--muted);
   font-size: 1.04rem;
+}
+
+.approach-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.approach-grid article {
+  border: 1px solid rgba(0, 124, 137, 0.25);
+  border-radius: 8px;
+  padding: 24px;
+  background: linear-gradient(135deg, #ffffff 0%, #f3fbfa 100%);
+  box-shadow: 0 10px 30px rgba(13, 39, 50, 0.06);
+}
+
+.approach-grid span {
+  display: inline-flex;
+  width: 34px;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  border: 1px solid rgba(0, 124, 137, 0.26);
+  border-radius: 8px;
+  background: var(--deep);
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 850;
+}
+
+.approach-grid p {
+  margin: 12px 0 0;
+  color: var(--muted);
 }
 
 .work-grid {
@@ -551,6 +621,7 @@ footer p {
   }
 
   .proof-points,
+  .approach-grid,
   .work-grid,
   .systems-grid,
   .panel-metrics {
