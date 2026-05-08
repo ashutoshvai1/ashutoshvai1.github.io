@@ -55,11 +55,13 @@
         <aside class="system-panel" aria-label="Efficient ML research system diagram">
           <div class="panel-header">
             <span>Architecture + compression for deployable ML</span>
-            <span>design / compress / deploy</span>
           </div>
           <svg class="system-map" viewBox="0 0 640 430" role="img" aria-labelledby="system-map-title">
             <title id="system-map-title">A diagram showing efficient ML work through architecture design, compression, deployment constraints, and deployable ML systems.</title>
             <defs>
+              <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0d2732" flood-opacity="0.12"></feDropShadow>
+              </filter>
               <marker id="arrow-design" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
                 <path class="marker-design" d="M0,0 L0,6 L8,3 z"></path>
               </marker>
@@ -70,41 +72,52 @@
                 <path class="marker-constraint" d="M0,0 L0,6 L8,3 z"></path>
               </marker>
             </defs>
-            <path class="connector design-flow" d="M204 96 H232"></path>
-            <path class="connector compress-flow" d="M204 302 H232"></path>
-            <path class="connector design-flow" d="M402 124 L448 174"></path>
-            <path class="connector compress-flow" d="M402 274 L448 256"></path>
-            <path class="connector constraint-flow" d="M470 215 H492"></path>
+            <path class="connector design-flow" d="M200 104 C212 104 224 104 236 104"></path>
+            <path class="connector compress-flow" d="M200 304 C212 304 224 304 236 304"></path>
+            <path class="connector design-flow" d="M396 104 C382 124 358 154 328 188"></path>
+            <path class="connector compress-flow" d="M396 304 C382 286 358 262 328 244"></path>
+            <path class="connector constraint-flow" d="M328 216 C390 216 450 216 510 216"></path>
 
-            <g class="node node-a">
-              <rect x="40" y="62" width="164" height="68" rx="8"></rect>
-              <text x="122" y="91" text-anchor="middle">Problem</text>
-              <text x="122" y="115" text-anchor="middle">structure</text>
+            <g class="node node-a" filter="url(#soft-shadow)">
+              <rect x="40" y="70" width="160" height="68" rx="10"></rect>
+              <text x="120" y="100" text-anchor="middle">Problem</text>
+              <text x="120" y="124" text-anchor="middle">structure</text>
             </g>
-            <g class="node node-b">
-              <rect x="238" y="62" width="164" height="68" rx="8"></rect>
-              <text x="320" y="91" text-anchor="middle">Design lean</text>
-              <text x="320" y="115" text-anchor="middle">architecture</text>
+            <g class="node node-b" filter="url(#soft-shadow)">
+              <rect x="236" y="70" width="160" height="68" rx="10"></rect>
+              <text x="316" y="100" text-anchor="middle">Design lean</text>
+              <text x="316" y="124" text-anchor="middle">architecture</text>
             </g>
-            <g class="node node-c">
-              <rect x="40" y="268" width="164" height="68" rx="8"></rect>
-              <text x="122" y="297" text-anchor="middle">Pretrained</text>
-              <text x="122" y="321" text-anchor="middle">model</text>
+            <g class="node node-c" filter="url(#soft-shadow)">
+              <rect x="40" y="270" width="160" height="68" rx="10"></rect>
+              <text x="120" y="300" text-anchor="middle">Pretrained</text>
+              <text x="120" y="324" text-anchor="middle">model</text>
             </g>
-            <g class="node node-d">
-              <rect x="238" y="268" width="164" height="68" rx="8"></rect>
-              <text x="320" y="297" text-anchor="middle">Compress</text>
-              <text x="320" y="321" text-anchor="middle">model</text>
+            <g class="node node-d" filter="url(#soft-shadow)">
+              <rect x="236" y="270" width="160" height="68" rx="10"></rect>
+              <text x="316" y="300" text-anchor="middle">Compress</text>
+              <text x="316" y="324" text-anchor="middle">model</text>
             </g>
-            <g class="constraint-box">
-              <rect x="170" y="174" width="300" height="82" rx="8"></rect>
-              <text x="320" y="207" text-anchor="middle">Latency / memory / compute</text>
-              <text x="320" y="232" text-anchor="middle">constraints</text>
+            <g class="constraint-box" filter="url(#soft-shadow)">
+              <rect x="108" y="158" width="220" height="96" rx="12"></rect>
+              <text class="constraint-title" x="218" y="186" text-anchor="middle">Deployment constraints</text>
+              <g class="constraint-pill">
+                <rect x="120" y="198" width="60" height="30" rx="15"></rect>
+                <text x="150" y="218" text-anchor="middle">Latency</text>
+              </g>
+              <g class="constraint-pill">
+                <rect x="188" y="198" width="60" height="30" rx="15"></rect>
+                <text x="218" y="218" text-anchor="middle">Memory</text>
+              </g>
+              <g class="constraint-pill">
+                <rect x="256" y="198" width="60" height="30" rx="15"></rect>
+                <text x="286" y="218" text-anchor="middle">Compute</text>
+              </g>
             </g>
-            <g class="outcome">
-              <rect x="500" y="178" width="112" height="74" rx="8"></rect>
-              <text x="556" y="209" text-anchor="middle">Deployable</text>
-              <text x="556" y="233" text-anchor="middle">ML systems</text>
+            <g class="outcome" filter="url(#soft-shadow)">
+              <rect x="510" y="174" width="106" height="84" rx="12"></rect>
+              <text x="563" y="210" text-anchor="middle">Deployable</text>
+              <text x="563" y="235" text-anchor="middle">ML systems</text>
             </g>
           </svg>
           <div class="panel-metrics">

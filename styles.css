@@ -209,13 +209,14 @@ h3 {
 .panel-header {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 16px;
-  padding: 18px 20px;
+  padding: 16px 20px;
   border-bottom: 1px solid var(--line);
   color: var(--muted);
-  font-size: 0.82rem;
+  font-size: 0.78rem;
   font-weight: 800;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
@@ -228,17 +229,17 @@ h3 {
   width: 100%;
   height: auto;
   background:
-    linear-gradient(90deg, rgba(36, 87, 255, 0.045) 1px, transparent 1px),
-    linear-gradient(0deg, rgba(36, 87, 255, 0.045) 1px, transparent 1px);
-  background-size: 34px 34px;
+    linear-gradient(90deg, rgba(36, 87, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(0deg, rgba(36, 87, 255, 0.025) 1px, transparent 1px);
+  background-size: 32px 32px;
 }
 
 .connector {
   fill: none;
   stroke: var(--blue);
-  stroke-width: 3;
+  stroke-width: 2.5;
   stroke-linecap: round;
-  opacity: 0.72;
+  opacity: 0.82;
 }
 
 .design-flow {
@@ -276,7 +277,7 @@ h3 {
 
 .node text {
   fill: var(--deep);
-  font-size: 17px;
+  font-size: 16px;
   font-weight: 800;
 }
 
@@ -297,26 +298,42 @@ h3 {
 }
 
 .constraint-box rect {
-  fill: #ffffff;
-  stroke: rgba(0, 124, 137, 0.38);
+  fill: rgba(255, 255, 255, 0.97);
+  stroke: rgba(0, 124, 137, 0.42);
   stroke-width: 2;
 }
 
 .constraint-box text {
   fill: var(--deep);
-  font-size: 17px;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.constraint-box .constraint-title {
+  font-size: 15px;
   font-weight: 850;
 }
 
+.constraint-pill rect {
+  fill: rgba(0, 124, 137, 0.09);
+  stroke: rgba(0, 124, 137, 0.3);
+  stroke-width: 1.4;
+}
+
+.constraint-pill text {
+  font-size: 13px;
+  font-weight: 760;
+}
+
 .outcome rect {
-  fill: var(--deep);
-  stroke: rgba(0, 124, 137, 0.7);
+  fill: #0f3443;
+  stroke: rgba(0, 124, 137, 0.78);
   stroke-width: 2;
 }
 
 .outcome text {
   fill: #ffffff;
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 850;
 }
 
