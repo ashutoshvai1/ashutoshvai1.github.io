@@ -28,10 +28,7 @@
           <p class="eyebrow">Efficient ML / deployable AI systems</p>
           <h1>Ashutosh Vaishnav</h1>
           <p class="lead">
-            ML researcher focused on efficient machine learning and deployable
-            AI systems. I design lean architectures from scratch when structure
-            can replace size, and compress pretrained models for real latency,
-            memory, and compute constraints.
+            ML researcher focused on efficient machine learning and ML systems: designing lean architectures from scratch, compressing pretrained models, and building practical paths from research ideas to deployment.
           </p>
           <div class="hero-actions" aria-label="Primary links">
             <a class="button primary" href="assets/cv.pdf">Download CV</a>
@@ -57,61 +54,63 @@
 
         <aside class="system-panel" aria-label="Efficient ML research system diagram">
           <div class="panel-header">
-            <span>Two Paths To Deployable AI</span>
-            <span>architecture + compression</span>
+            <span>Architecture + compression for deployable ML</span>
+            <span>design / compress / deploy</span>
           </div>
           <svg class="system-map" viewBox="0 0 640 430" role="img" aria-labelledby="system-map-title">
-            <title id="system-map-title">A diagram showing efficient ML work through architecture design from scratch and compression of pretrained models.</title>
+            <title id="system-map-title">A diagram showing efficient ML work through architecture design, compression, deployment constraints, and deployable ML systems.</title>
             <defs>
-              <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
-                <path d="M0,0 L0,6 L8,3 z"></path>
+              <marker id="arrow-design" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+                <path class="marker-design" d="M0,0 L0,6 L8,3 z"></path>
+              </marker>
+              <marker id="arrow-compress" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+                <path class="marker-compress" d="M0,0 L0,6 L8,3 z"></path>
+              </marker>
+              <marker id="arrow-constraint" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+                <path class="marker-constraint" d="M0,0 L0,6 L8,3 z"></path>
               </marker>
             </defs>
-            <path class="flow" d="M126 120 H262"></path>
-            <path class="flow" d="M378 120 H514"></path>
-            <path class="flow amber-flow" d="M126 304 H262"></path>
-            <path class="flow amber-flow" d="M378 304 H514"></path>
-            <path class="merge-flow" d="M514 120 C574 160 574 264 514 304"></path>
-            <path class="feedback-flow" d="M320 360 C246 404 142 382 110 326"></path>
+            <path class="connector design-flow" d="M204 96 H232"></path>
+            <path class="connector compress-flow" d="M204 302 H232"></path>
+            <path class="connector design-flow" d="M402 124 L448 174"></path>
+            <path class="connector compress-flow" d="M402 274 L448 256"></path>
+            <path class="connector constraint-flow" d="M470 215 H492"></path>
 
-            <g class="lane-label">
-              <text x="78" y="56">Path 1</text>
-              <text x="78" y="240">Path 2</text>
-            </g>
             <g class="node node-a">
-              <rect x="64" y="82" width="164" height="78" rx="8"></rect>
-              <text x="88" y="113">Structure</text>
-              <text x="88" y="139">in the data</text>
+              <rect x="40" y="62" width="164" height="68" rx="8"></rect>
+              <text x="122" y="91" text-anchor="middle">Problem</text>
+              <text x="122" y="115" text-anchor="middle">structure</text>
             </g>
             <g class="node node-b">
-              <rect x="268" y="82" width="156" height="78" rx="8"></rect>
-              <text x="292" y="113">Design lean</text>
-              <text x="292" y="139">architecture</text>
+              <rect x="238" y="62" width="164" height="68" rx="8"></rect>
+              <text x="320" y="91" text-anchor="middle">Design lean</text>
+              <text x="320" y="115" text-anchor="middle">architecture</text>
             </g>
             <g class="node node-c">
-              <rect x="64" y="266" width="164" height="78" rx="8"></rect>
-              <text x="88" y="297">Pretrained</text>
-              <text x="88" y="323">model</text>
+              <rect x="40" y="268" width="164" height="68" rx="8"></rect>
+              <text x="122" y="297" text-anchor="middle">Pretrained</text>
+              <text x="122" y="321" text-anchor="middle">model</text>
             </g>
             <g class="node node-d">
-              <rect x="268" y="266" width="156" height="78" rx="8"></rect>
-              <text x="292" y="297">Compress to</text>
-              <text x="292" y="323">constraints</text>
+              <rect x="238" y="268" width="164" height="68" rx="8"></rect>
+              <text x="320" y="297" text-anchor="middle">Compress</text>
+              <text x="320" y="321" text-anchor="middle">model</text>
+            </g>
+            <g class="constraint-box">
+              <rect x="170" y="174" width="300" height="82" rx="8"></rect>
+              <text x="320" y="207" text-anchor="middle">Latency / memory / compute</text>
+              <text x="320" y="232" text-anchor="middle">constraints</text>
             </g>
             <g class="outcome">
-              <rect x="452" y="174" width="132" height="84" rx="8"></rect>
-              <text x="518" y="207" text-anchor="middle">Deployable</text>
-              <text x="518" y="233" text-anchor="middle">AI system</text>
-            </g>
-            <g class="constraint-chip">
-              <rect x="228" y="186" width="184" height="54" rx="27"></rect>
-              <text x="320" y="220" text-anchor="middle">latency / memory / compute</text>
+              <rect x="500" y="178" width="112" height="74" rx="8"></rect>
+              <text x="556" y="209" text-anchor="middle">Deployable</text>
+              <text x="556" y="233" text-anchor="middle">ML systems</text>
             </g>
           </svg>
           <div class="panel-metrics">
-            <div><strong>Scratch</strong><span>efficient architectures when structure can replace size</span></div>
-            <div><strong>Compress</strong><span>pretrained models toward real deployment constraints</span></div>
-            <div><strong>Deploy</strong><span>systems thinking around latency, memory, compute, and reliability</span></div>
+            <div><strong>Design</strong><span>lean architectures from problem structure</span></div>
+            <div><strong>Compress</strong><span>pretrained models under deployment constraints</span></div>
+            <div><strong>Deploy</strong><span>practical paths from research ideas to systems</span></div>
           </div>
         </aside>
       </section>
@@ -324,7 +323,7 @@
         <div class="section-shell two-column">
           <div class="section-heading sticky-heading">
             <p class="eyebrow">Foundation</p>
-            <h2>Technical foundations.</h2>
+            <h2>Engineering foundations for ML research.</h2>
             <p>
               I combine a computer science PhD focus on efficient ML systems
               with earlier training in information networks and electrical

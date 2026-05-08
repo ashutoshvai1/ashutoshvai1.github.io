@@ -208,6 +208,7 @@ h3 {
 
 .panel-header {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   gap: 16px;
   padding: 18px 20px;
@@ -232,33 +233,39 @@ h3 {
   background-size: 34px 34px;
 }
 
-.flow,
-.merge-flow,
-.feedback-flow {
+.connector {
   fill: none;
   stroke: var(--blue);
   stroke-width: 3;
   stroke-linecap: round;
   opacity: 0.72;
-  marker-end: url("#arrow");
 }
 
-.amber-flow {
-  stroke: var(--amber);
+.design-flow {
+  stroke: rgba(36, 87, 255, 0.72);
+  marker-end: url("#arrow-design");
 }
 
-.merge-flow {
-  stroke: var(--teal);
+.compress-flow {
+  stroke: rgba(176, 93, 0, 0.68);
+  marker-end: url("#arrow-compress");
 }
 
-.feedback-flow {
-  stroke: var(--muted);
-  stroke-dasharray: 7 8;
-  opacity: 0.55;
+.constraint-flow {
+  stroke: rgba(0, 124, 137, 0.78);
+  marker-end: url("#arrow-constraint");
 }
 
-.system-map marker path {
+.marker-design {
   fill: var(--blue);
+}
+
+.marker-compress {
+  fill: var(--amber);
+}
+
+.marker-constraint {
+  fill: var(--teal);
 }
 
 .node rect {
@@ -269,7 +276,7 @@ h3 {
 
 .node text {
   fill: var(--deep);
-  font-size: 18px;
+  font-size: 17px;
   font-weight: 800;
 }
 
@@ -277,15 +284,28 @@ h3 {
   stroke: rgba(0, 124, 137, 0.7);
 }
 
+.node-b rect {
+  stroke: rgba(36, 87, 255, 0.35);
+}
+
 .node-c rect {
   stroke: rgba(176, 93, 0, 0.65);
 }
 
-.lane-label text {
-  fill: var(--muted);
-  font-size: 14px;
+.node-d rect {
+  stroke: rgba(176, 93, 0, 0.65);
+}
+
+.constraint-box rect {
+  fill: #ffffff;
+  stroke: rgba(0, 124, 137, 0.38);
+  stroke-width: 2;
+}
+
+.constraint-box text {
+  fill: var(--deep);
+  font-size: 17px;
   font-weight: 850;
-  text-transform: uppercase;
 }
 
 .outcome rect {
@@ -296,19 +316,7 @@ h3 {
 
 .outcome text {
   fill: #ffffff;
-  font-size: 18px;
-  font-weight: 850;
-}
-
-.constraint-chip rect {
-  fill: #ffffff;
-  stroke: rgba(0, 124, 137, 0.28);
-  stroke-width: 2;
-}
-
-.constraint-chip text {
-  fill: var(--deep);
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 850;
 }
 
@@ -595,10 +603,13 @@ footer p {
 @media (max-width: 680px) {
   .site-header {
     position: static;
+    flex-wrap: wrap;
     align-items: flex-start;
   }
 
   nav {
+    width: 100%;
+    justify-content: flex-start;
     gap: 12px;
     font-size: 0.88rem;
   }
@@ -618,6 +629,11 @@ footer p {
 
   .lead {
     font-size: 1.08rem;
+  }
+
+  .hero-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .proof-points,
@@ -669,6 +685,10 @@ footer p {
 
   .button {
     width: 100%;
+  }
+
+  .hero-actions {
+    grid-template-columns: 1fr;
   }
 
   .system-panel {
