@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Ashutosh Vaishnav | Efficient ML Researcher</title>
+    <title>Ashutosh Vaishnav | Efficient ML and Time-Series Forecasting</title>
     <meta
       name="description"
-      content="Ashutosh Vaishnav is an ML researcher focused on efficient machine learning, model compression, and deployable AI systems."
+      content="Ashutosh Vaishnav is an ML researcher focused on efficient machine learning, time-series forecasting, and model compression. NeurIPS 2026 author."
     >
     <link rel="stylesheet" href="styles.css">
   </head>
@@ -25,10 +25,18 @@
     <main id="top">
       <section class="hero section-shell">
         <div class="hero-copy">
-          <p class="eyebrow">Efficient ML / deployable AI systems</p>
+          <p class="eyebrow">Efficient ML / time-series forecasting</p>
           <h1>Ashutosh Vaishnav</h1>
           <p class="lead">
-            ML researcher focused on efficient machine learning and ML systems: designing lean architectures from scratch, compressing pretrained models, and building practical paths from research ideas to deployment.
+            ML researcher focused on efficient machine learning and time-series forecasting: designing lean architectures from problem structure, compressing pretrained models, and building practical paths from research ideas to deployment.
+          </p>
+          <p class="announcement">
+            <strong>NeurIPS 2026</strong>
+            <span>
+              Presenting <a href="https://neurips.cc/virtual/2026/loc/sydney/poster/152048">Filter Banks</a> in Sydney: Thu Dec 10, 5&ndash;8 PM, Hall 1&ndash;4, poster #S2300.
+              <a href="https://openreview.net/forum?id=VuOChaTi6n">Paper</a> &middot;
+              <a href="https://github.com/ashutoshvai1/FilterBanks">Code</a>
+            </span>
           </p>
           <div class="hero-actions" aria-label="Primary links">
             <a class="button primary" href="assets/cv.pdf">Download CV</a>
@@ -39,11 +47,11 @@
           <dl class="proof-points" aria-label="Profile highlights">
             <div>
               <dt>Current role</dt>
-              <dd>PhD researcher in Computer Science at Aalto University</dd>
+              <dd>PhD researcher in Computer Science at Aalto University, graduating 2027</dd>
             </div>
             <div>
               <dt>Research focus</dt>
-              <dd>Efficient architectures, model compression, edge ML, forecasting</dd>
+              <dd>Efficient architectures, time-series forecasting, model compression, edge ML</dd>
             </div>
             <div>
               <dt>Systems range</dt>
@@ -156,15 +164,21 @@
 
         <div class="work-grid">
           <article class="work-card featured">
-            <p class="work-type">Time-series forecasting</p>
-            <h3>Low-rank models for efficient and accurate forecasting</h3>
+            <p class="work-type">Time-series forecasting &middot; NeurIPS 2026</p>
+            <h3>Filter Banks: low-rank models for efficient time-series forecasting</h3>
             <p>
-              Analyzes intrinsic low-rank structure in common time-series
-              benchmarks and uses it to challenge heavier forecasting pipelines.
+              Shows through reduced-rank regression and kernel analysis that
+              common long-term forecasting benchmarks are intrinsically low-rank,
+              then builds compact models that exploit it.
             </p>
             <ul>
-              <li>Designed a simpler filterbank architecture for strong evaluated benchmark performance.</li>
-              <li>Focused on reducing model complexity without giving up accuracy.</li>
+              <li>Filter bank architectures, shallow and deep, whose hyperparameters bound the model's rank.</li>
+              <li>Lowest test MSE in 11 of 12 settings on Weather, Electricity and Traffic, with far fewer operations than transformer and mixer models.</li>
+              <li>
+                <a href="https://openreview.net/forum?id=VuOChaTi6n">Paper</a> &middot;
+                <a href="https://github.com/ashutoshvai1/FilterBanks">Code</a> &middot;
+                <a href="https://neurips.cc/virtual/2026/loc/sydney/poster/152048">NeurIPS page</a>
+              </li>
             </ul>
           </article>
 
@@ -277,10 +291,10 @@
         <div class="publication-list">
           <article>
             <div>
-              <h3>Low-rank Models for Efficient and Accurate Time Series Forecasting</h3>
-              <p>Manuscript on low-rank structure and efficient forecasting architectures evaluated against stronger baselines.</p>
+              <h3>Filter Banks: from Low-Rank Representations to Deep Models for Efficient Time Series Forecasting</h3>
+              <p>Low-rank structure in forecasting benchmarks, and filter bank architectures that match or beat heavier models at lower compute.</p>
             </div>
-            <span>In review</span>
+            <a href="https://openreview.net/forum?id=VuOChaTi6n">NeurIPS 2026</a>
           </article>
           <article>
             <div>
@@ -368,7 +382,7 @@
       <section class="section-shell contact-section" id="contact">
         <div>
           <p class="eyebrow">Contact</p>
-          <h2>Reach out if you want to talk about efficient ML, model compression, architecture design, or ML systems.</h2>
+          <h2>Reach out if you want to talk about efficient ML, time-series forecasting, model compression, or ML systems.</h2>
         </div>
         <div class="contact-actions">
           <a class="button primary" href="mailto:mrashutoshv@gmail.com">mrashutoshv@gmail.com</a>
