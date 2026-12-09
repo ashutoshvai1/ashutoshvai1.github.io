@@ -33,7 +33,7 @@
           <p class="announcement">
             <strong>NeurIPS 2026</strong>
             <span>
-              Presenting <a href="https://neurips.cc/virtual/2026/loc/sydney/poster/152048">Filter Banks</a> in Sydney: Thu Dec 10, 5&ndash;8 PM, Hall 1&ndash;4, poster #S2300.
+              <a href="https://neurips.cc/virtual/2026/loc/sydney/poster/152048">Filter Banks</a>: low-rank models for efficient time-series forecasting.
               <a href="https://openreview.net/forum?id=VuOChaTi6n">Paper</a> &middot;
               <a href="https://github.com/ashutoshvai1/FilterBanks">Code</a>
             </span>
@@ -209,15 +209,15 @@
           </article>
 
           <article class="work-card">
-            <p class="work-type">Efficient AIoT inference</p>
-            <h3>Mixture of class-aware experts</h3>
+            <p class="work-type">On-device vision &middot; In preparation</p>
+            <h3>Dense-to-MoE conversion of vision transformers</h3>
             <p>
-              Explores class-aware pruning to construct efficient mixture-of-experts
-              inference paths for AIoT devices.
+              Converts a pretrained vision transformer into a mixture of experts
+              for AIoT devices, reusing its weights instead of training from scratch.
             </p>
             <ul>
-              <li>Explores confidence-based routing for selective computation.</li>
-              <li>Targets efficiency gains and accuracy improvements together.</li>
+              <li>With weights frozen, beats prior frozen-weight vision conversions by up to 10 points on ImageNet-1K.</li>
+              <li>On a Jetson AGX Orin, cuts FP16 latency by 13&ndash;17% and dynamic energy by 19&ndash;22% versus the dense model.</li>
             </ul>
           </article>
 
